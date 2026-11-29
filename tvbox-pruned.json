@@ -1,0 +1,108 @@
+{
+  "sites": [
+    {
+      "key": "ffzy",
+      "name": "非凡资源",
+      "type": 1,
+      "api": "https://api.ffzyapi.com/api.php/provide/vod/"
+    },
+    {
+      "key": "lzi",
+      "name": "量子资源",
+      "type": 1,
+      "api": "https://cj.lziapi.com/api.php/provide/vod/"
+    },
+    {
+      "key": "dyttzy",
+      "name": "电影天堂资源",
+      "type": 1,
+      "api": "https://caiji.dyttzyapi.com/api.php/provide/vod/"
+    },
+    {
+      "key": "guangsu",
+      "name": "光速资源",
+      "type": 1,
+      "api": "https://api.guangsuapi.com/api.php/provide/vod/",
+      "quickSearch": 0
+    },
+    {
+      "key": "subo",
+      "name": "素博资源",
+      "type": 1,
+      "api": "https://subocaiji.com/api.php/provide/vod/",
+      "quickSearch": 0
+    },
+    {
+      "key": "jszy",
+      "name": "极速资源",
+      "type": 1,
+      "api": "https://jszyapi.com/api.php/provide/vod/",
+      "quickSearch": 0
+    },
+    {
+      "key": "bfzy",
+      "name": "暴风资源（短剧）",
+      "type": 1,
+      "api": "https://bfzyapi.com/api.php/provide/vod/",
+      "quickSearch": 0
+    },
+    {
+      "key": "360zy",
+      "name": "360资源（短剧/动漫）",
+      "type": 1,
+      "api": "https://360zy.com/api.php/provide/vod/",
+      "quickSearch": 0
+    },
+    {
+      "key": "modu",
+      "name": "魔都资源（动漫）",
+      "type": 1,
+      "api": "https://www.mdzyapi.com/api.php/provide/vod/",
+      "quickSearch": 0
+    }
+  ],
+  "lives": [
+    {
+      "name": "央视IPv6(peter)",
+      "url": "https://peterhchina.github.io/iptv/CCTV-V6.m3u",
+      "epg": "https://live.fanmingming.com/e.xml",
+      "logo": "https://live.fanmingming.com/tv/{name}.png"
+    },
+    {
+      "name": "央视IPv4(peter)",
+      "url": "https://peterhchina.github.io/iptv/CCTV-V4.m3u",
+      "epg": "https://live.fanmingming.com/e.xml",
+      "logo": "https://live.fanmingming.com/tv/{name}.png"
+    },
+    {
+      "name": "香港频道(sammy)",
+      "url": "https://cdn.jsdelivr.net/gh/sammy0101/hk-iptv-auto@main/hk_live.m3u",
+      "epg": "https://live.fanmingming.com/e.xml",
+      "logo": "https://live.fanmingming.com/tv/{name}.png"
+    },
+    {
+      "name": "港台+国际(Guovin)",
+      "url": "https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/ipv4/result.m3u",
+      "epg": "https://live.fanmingming.com/e.xml",
+      "logo": "https://live.fanmingming.com/tv/{name}.png"
+    },
+    {
+      "name": "综合IPv4(zbds)",
+      "url": "https://live.zbds.top/tv/iptv4.m3u",
+      "epg": "https://live.fanmingming.com/e.xml",
+      "logo": "https://live.fanmingming.com/tv/{name}.png"
+    }
+  ],
+  "parses": [
+    {
+      "name": "虾米解析",
+      "type": 0,
+      "url": "https://jx.xmflv.com/?url="
+    },
+    {
+      "name": "夜幕解析",
+      "type": 0,
+      "url": "https://www.yemu.xyz/?url="
+    }
+  ]
+}
